@@ -1,5 +1,5 @@
 **Entradas:**
 
-- Objetivos y criterios de éxito
+- [Objetivos y criterios de éxito](objetivos-y-criterios-de-éxito)
 - [Actores relevantes](actores-relevantes)
-- Modelo de dominio
+- [Modelos](modelos)
