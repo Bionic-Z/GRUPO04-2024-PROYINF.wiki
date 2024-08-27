@@ -1,4 +1,4 @@
-# **Actores:**
+**Actores:**
 
   **Actores Internos**
 
