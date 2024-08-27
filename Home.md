@@ -1,5 +1,5 @@
 **Entradas:**
 
 - Objetivos y criterios de éxito
-- Actores relevantes y Diagrama de contexto
+- [Actores relevantes](actores-relevantes)
 - Modelo de dominio
