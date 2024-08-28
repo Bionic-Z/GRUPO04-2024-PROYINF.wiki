@@ -1,4 +1,4 @@
-**Actores:**
+# **Actores:**
 
   **Actores Internos**
 
@@ -12,3 +12,5 @@
 
    -Profesionales de los servicios del Minagri (FIA, Inia, Ciren, Conaf, Odepa, Infor, Sag, Indap), Corfo, Min. Ciencias, Universidades, Empresas 
    Consultoras
+
+# **Diagrama de contexto**
