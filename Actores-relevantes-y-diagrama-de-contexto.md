@@ -1,16 +1,12 @@
 # **Actores:**
 
-  **Actores Internos**
+- **Admin**: Responsable del proceso de creación de boletines. Debe ingresar todos los parámetros necesarios en el software para generar el boletín solicitado.
 
-   -Administrador: Unidad de Informacion
+- **Lectores**: Usuarios finales que leen los boletines generados por el software. Acceden a los boletines a través del sitio web habilitado.
 
-   -Colaboradores: Equipo de U3I, Ejecutivos de Innovación de la Unidad de Programas y Proyectos, UPP, Unidad de Desarrollo Territorial, UDT
+- **Especialista**: Encargado de evaluar la calidad de los boletines generados. Revisa el contenido de estos para asegurarse que cumplan con los estándares establecidos y entrega retroalimentación al software para obtener mejores resultados a futuro.
 
-  **Actores Externos**
-
-   -Usuarios: de la Información generada en la Plataforma y en el proceso de Vigilancia (Boletines, Estudios y Panoramas)
-
-   -Profesionales de los servicios del Minagri (FIA, Inia, Ciren, Conaf, Odepa, Infor, Sag, Indap), Corfo, Min. Ciencias, Universidades, Empresas 
-   Consultoras
+- **Fuentes**: Fuentes previamente seleccionadas de las cuales se extrae la información necesaria para la creación de los boletines.
 
 # **Diagrama de contexto**
+![Blank diagram - Page 1](https://github.com/user-attachments/assets/42730203-4167-494a-a6e3-796739429ff6)
