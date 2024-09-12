@@ -1,12 +1,12 @@
 # Diagramas de secuencia
 
-Historia de usuario 1:
+_Historia de usuario 1:_
+**"Como administrador quiero ingresar parámetros y fuentes para generar un boletín"**
+
+
+_Historia de usuario 2:_
 
 
 
-Historia de usuario 2:
 
-
-
-
-Historia de usuario 3:
+_Historia de usuario 3:_
