@@ -1,12 +1,7 @@
 # **Objetivos y criterios de éxito**
 
-### Objetivo final: 
-Producir boletines, según un modelo establecido, de manera eficiente siguiendo tendencias del mercado.
-
-### Sub-objetivos:
-- Entrenar una IA para que pueda filtrar de manera correcta los datos entregados.
-- Tener una página funcional en la que un usuario Administrador pueda crear los boletines.
-- Obtener todos los datos necesarios con webscraping.
+### Objetivo: 
+Producir boletines, mediante el uso de IA, con una estructura establecida y contenido solicitado, de modo que siga las tendencias del mercado.
 
 ### Criterios de éxito:
 
