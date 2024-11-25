@@ -39,6 +39,7 @@ Apartado para validar, ver y retroalimentar un boletín
 <p align="center">
   <img src="https://github.com/user-attachments/assets/fe5d1944-a967-47c9-b4a1-63936a62bd36" width="900" height="500">
   <img src="https://github.com/user-attachments/assets/5a4431bb-f8aa-4da6-ad40-e7967ad7dea9" width="900" height="500">
+  <img src="https://github.com/user-attachments/assets/be415e3e-c147-413b-bcb2-6cbb7ecdc7b7" width="900" height="500">
   <img src="https://github.com/user-attachments/assets/ecd8f504-3754-4045-86da-9d442e1a28fd" width="900" height="500">
 </p>
 
