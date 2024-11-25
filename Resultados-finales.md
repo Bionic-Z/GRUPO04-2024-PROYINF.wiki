@@ -63,4 +63,4 @@ Producir boletines con una estructura establecida y contenido solicitado.
 Sí se crean boletines en menos de un mes y con el formato requerido, por lo que a nuestro parecer como grupo es un éxito, ya que a pesar de que no se hace uso de IA, sí hay una implementación funcional que abarca la gran cantidad de historias de usuario identificadas. Es posible que el resultado fuera mejor si hubiésemos tenido conocimiento sobré cómo utilizar IA (el punto central) y si realmente tuviéramos todo el tiempo para dedicar al proyecto.
 
 # Video de implementación final:
-https://youtu.be/eaJ3aH8rNG8
+https://youtu.be/biPBmX9duXE?si=g_7AO7hyevVLk70e
