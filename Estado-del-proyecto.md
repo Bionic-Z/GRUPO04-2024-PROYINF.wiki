@@ -1,9 +1,13 @@
 # Autoevaluación SEMAT
-### Stakeholders (Prioritario)
+### Stakeholders
+> [!IMPORTANT]  
+> **Prioritario** porque necesitamos saber qué quiere solucionar el cliente
 
 ### Opportunity
 
-### Software system (Prioritario)
+### Software system
+> [!IMPORTANT]  
+> **Prioritario** por la necesidad actual de tener la base del software
 
 ### Work
 
