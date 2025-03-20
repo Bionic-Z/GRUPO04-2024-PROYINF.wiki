@@ -1,14 +1,14 @@
-# Autoevaluación SEMAT
-## Stakeholders (Prioritario)
+## Autoevaluación SEMAT
+### Stakeholders (Prioritario)
 
-## Opportunity
+### Opportunity
 
-## Software system (Prioritario)
+### Software system (Prioritario)
 
-## Work
+### Work
 
-## Way of working
+### Way of working
 
-## Team
+### Team
 
-## Requirements
+### Requirements
