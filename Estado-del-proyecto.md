@@ -1,4 +1,4 @@
-## Autoevaluación SEMAT
+# Autoevaluación SEMAT
 ### Stakeholders (Prioritario)
 
 ### Opportunity
@@ -13,7 +13,7 @@
 
 ### Requirements
 
-## Riesgos identificados
+# Riesgos identificados
 
 ### Riesgo X
 _Probabilidad de ocurrencia: Alto_
