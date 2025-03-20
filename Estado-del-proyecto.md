@@ -1,7 +1,7 @@
 # Autoevaluación SEMAT
 ### Stakeholders
 > [!IMPORTANT]  
-> **Prioritario** porque necesitamos saber qué quiere solucionar el cliente
+> **Prioritario** porque necesitamos saber los objetivos actuales del cliente
 
 ### Opportunity
 
