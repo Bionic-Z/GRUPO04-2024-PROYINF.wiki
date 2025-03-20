@@ -3,19 +3,27 @@
 > [!IMPORTANT]  
 > **Prioritario** porque necesitamos saber los objetivos actuales del cliente
 
+_Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
+
 ### Opportunity
 
 ### Software system
 > [!IMPORTANT]  
 > **Prioritario** por la necesidad actual de tener la base del software
 
+_Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
+
 ### Work
+_Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
 
 ### Way of working
+_Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
 
 ### Team
+_Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
 
 ### Requirements
+_Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
 
 # Riesgos identificados
 
