@@ -8,5 +8,10 @@
 - [Servicios](servicios)
 - [Resultados finales](resultados-finales)
 
+## Contexto del proyecto 2024-02
+- [Contexto](contexto)
+
+
 ## Ingeniería de software
 - [Estado del proyecto](estado-del-proyecto)
+
