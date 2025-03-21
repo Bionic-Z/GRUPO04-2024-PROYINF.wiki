@@ -9,7 +9,7 @@
 - [Resultados finales](resultados-finales)
 
 ## Contexto del proyecto 2024-02
-- [Contexto](contexto)
+- [Historia del proyecto](historia-del-proyecto)
 
 
 ## Ingeniería de software
