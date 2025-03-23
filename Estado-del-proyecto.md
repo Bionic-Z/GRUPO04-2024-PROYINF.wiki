@@ -56,7 +56,7 @@ Hemos determinado que nos encontramos en el primer estado dado que se identifica
 - _Probabilidad de ocurrencia: Alto_
 - _Impacto: Alto_
 
-Debido a los problemas y requerimientos ambiguos que se presentaron entre el cliente y el equipo de desorrlo en la fase previa del proyecto, se mantiene un cuestionamiento sobre lo que se debe lograr exactamente. No tener un objetivo claro de la problemática que se quiere abordar con el proyecto a consecuencia de los múltiples cambios en lo requerimientos o ideas por parte del cliente, hacen que pueda ser complicado avanzar de manera eficiente.
+Debido a los problemas y requerimientos ambiguos que se presentaron entre el cliente y el equipo de desarrollo en la fase previa del proyecto, se mantiene un cuestionamiento sobre lo que se debe lograr exactamente. No tener un objetivo claro de la problemática que se quiere abordar con el proyecto a consecuencia de los múltiples cambios en los requerimientos o ideas por parte del cliente, hacen que pueda ser complicado avanzar de manera eficiente.
 
 También se presenta la incertidumbre sobre el cliente, desconociendo si el enfoque del proyecto tendrá el mismo cliente o mismo enfoque en base a que pueda cambiar el medio de comunicación tal y como intermediarios, representantes, etc.
 
@@ -64,13 +64,13 @@ También se presenta la incertidumbre sobre el cliente, desconociendo si el enfo
 - _Probabilidad de ocurrencia: Baja_
 - _Impacto: Medio_
 
-Respecto a la previa iteración del proyecto, el equipo confirmado ahora es completamente nuevo en donde solo un integrante migró directamente desde el proyecto anterior. Conforme avancemos en el proyecto habrá más conocimiento de cada una de las habilidades y sistema de trabajo del equipo, lo que puede eventualmente presentar un riesgo para el desarrollo con la incopatibilidad del equipo mismo.
+Respecto a la previa iteración del proyecto, el equipo confirmado ahora es completamente nuevo en donde solo un integrante migró directamente desde el proyecto anterior. Conforme avancemos en el proyecto habrá más conocimiento de cada una de las habilidades y sistema de trabajo del equipo, lo que puede eventualmente presentar un riesgo para el desarrollo con la incompatibilidad del equipo mismo.
 
 ### Stack de tecnología utilizada
 - _Probabilidad de ocurrencia: Media_
 - _Impacto: Medio_
 
-La adopción de tecnologías nuevas para este desarrollo o tecnologías ya existentes desntro del mismo pueden suponer un riesgo en cuanto a la productividad de cada miembro del equipo en función de su familiarizad con la misma.
+La adopción de tecnologías nuevas para este desarrollo o tecnologías ya existentes desntro del mismo pueden suponer un riesgo en cuanto a la productividad de cada miembro del equipo en función de su familiaridad con la misma.
 
 ### Dependencia de terceros
 - _Probabilidad de ocurrencia: Alta_
