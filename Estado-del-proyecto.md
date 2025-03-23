@@ -3,42 +3,52 @@
 > [!IMPORTANT]  
 > **Prioritario** porque necesitamos saber los objetivos actuales del cliente
 
-- _Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
+- _Estado actual: Recognized
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Para este Alpha, determinamos que nos encontramos en el estado 1, ya que estamos deficientes en la mayoría de los ítems del checklist del estado 2. La comunicación con el cliente fue muy deficiente en el proyecto en general, por ello, no se logró acordar responsabilidades con él, ni se logró un enfoque de colaboración entre las partes interesadas, y tampoco se obtuvo apoyo para la forma de trabajo del equipo. Pero creemos que el punto 2 de la checklist si se cumplió, porque el representante, en este caso el profesor, si fue autorizado a asumir responsabilidades, y a ser el intermediario entre nuestro equipo y el cliente.
+
+Además, establecemos que este es uno de los dos Alphas prioritarios en el proyecto, y por lo mismo, creemos que para alcanzar el siguiente estado sería fundamental poder establecer una comunicación abierta y constante con el cliente, y, de esta manera, recibir la retroalimentación que nos faltó en la etapa pasada del proyecto.
+
 
 ### Opportunity
-- _Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
+- _Estado actual: Value Established_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Hemos determinado que nos encontramos en el estado 3 (value established), ya que comprendemos la oportunidad de la idea, conocemos a varios stakeholders, contamos con una solución propuesta, y hemos identificado problemas y sus causas fundamentales. Además, tenemos claridad sobre el valor y el impacto que nuestro software ofrecería, evaluado a través de criterios de éxito. Sin embargo, no hemos alcanzado el estado 4 (viable) a pesar de tener una solución esbozada, por las siguientes razones: el cliente podría no estar completamente satisfecho con el resultado, la solución no nos parece suficientemente rentable, y los riesgos no son del todo manejables.
 
 ### Software system
 > [!IMPORTANT]  
 > **Prioritario** por la necesidad actual de tener la base del software
 
-- _Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
+- _Estado actual: Demonstrable_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Hemos determinado que nos encontramos en el estado 2 (Demonstrable), dado que actualmente el sistema de software puede ser operado (de manera limitada) por las partes interesadas, dado que la funcionalidad actual del sistema ha sido probada. Además, se conoce cuál es el contenido del sistema por medio de un video que demuestra la funcionalidad, y se tiene una documentación completa de su funcionamiento y bases. No obstante, para pasar al estado 3 (Usable), el rendimiento debe ser aceptable para el cliente y usuarios, además debe poder ser usado a nivel nacional y se debe comprender el valor añadido que el sistema de software proporciona al Ministerio de Agricultura y a sus usuarios. Las principales razones de ello son: Falta de organización y cohesión en el trabajo de equipo, falta de comunicación con clientes y usuarios para saber requerimientos, falta de conocimientos y falta de apoyo por parte del cliente.
+
+Este es el segundo Alpha prioritario en el proyecto, por ello, las principales medidas que se deben tomar son una mejora en la comunicación con el cliente, para de esta forma, comprender de mejor forma los requerimientos y también generar un lazo de apoyo con él. También debe haber un cambio a nivel grupo de modo que se enfatice el apoyo mutuo y el trabajo en equipo para realizar un avance notorio en el software, pues este solo funciona para ciertos datos dados, y por lo tanto, su funcionalidad no es completa, de este modo, existiría un progreso claro que sobrepasaría el estado 2 actual.
 
 ### Work
-- _Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
+- _Estado actual: Menos que Initiated_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+En relación al trabajo, no nos encontramos ni siquiera en el estado 1 (initiated), ya que; no es claro el resultado, no son claras las restricciones, no se conoce el cómo se financiará, tampoco se tiene conocimiento de todos los stakeholders ni la prioridad del trabajo ahora mismo, esto se debe principalmente a la falta de información y feedback de parte del cliente, ya que no quedó clara la idea desde un principio.
 
 ### Way of working
-- _Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
+- _Estado actual: Principles Established_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+En cuanto a la forma de trabajo, nos encontramos en el estado 1 (principles established), ya que se tiene conocimiento de las herramientas, el contexto y los principios del equipo, pero aún no se han acordado las prácticas ni la metodología específica para trabajar. No hemos alcanzado el estado 2 (foundation established) por dos razones principales:
+1. Estamos a la espera de la información actualizada por parte del cliente, ya que no se tiene certeza de si se continuará trabajando en las mismas condiciones o si habrá alguna variación que requiera definir una metodología específica.
+2. Es la primera vez que los cuatro integrantes trabajamos juntos, por lo que aún no hemos identificado nuestras fortalezas y áreas de mejora.
 
 ### Team
-- _Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
+- _Estado actual: Menos que Seeded_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Actualmente, el estado del equipo es 0, en base a la checklist, ya que el grupo actual no corresponde al mismo del semestre anterior, somos un grupo nuevo, por lo cual, aún no se conoce al equipo, ni los conocimientos y competencias de cada uno. Es por esto que tampoco se ha podido instituir un modelo de liderazgo, ni definir las restricciones o describir las responsabilidades de cada uno. Se establece la misión de conocer el proyecto, y progresar en él, pero sin conocer el resultado. Aunque si se ha podido instaurar mecanismos para que crezca el equipo, con reuniones de carácter introductorio y colaborativo. También, se conoce el tamaño del equipo, y el compromiso que ofrece cada uno con el proyecto.
+
+Igualmente, queremos mencionar que este Alpha es el tercero en la lista de prioridades, ya que dos integrantes de este equipo tuvieron problemas con sus antiguos equipos, y con esa experiencia se pudo reconocer que un equipo de trabajo deficiente puede comprometer el proyecto entero, al no haber una correcta delegación de tareas.
+
 
 ### Requirements
-- _Estado actual: Ejempo (esto es el estado de la tarjeta alpha)_
+- _Estado actual: Conceived_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Hemos determinado que nos encontramos en el primer estado dado que se identifican las partes interesadas (cliente, usuarios, entre otros) que están de acuerdo con el propósito del sistema, y por ende, se tiene una comprensión compartida del alcance de este por parte de los interesados. Además, existen diversos mecanismos para gestionar los requisitos, como modelos y diagramas, donde se prioriza el uso de IA. No obstante, para alcanzar el estado 2 (Bounded) se debe tener en claro el éxito del sistema, es decir, debe ser aprobado, y para ello, es esencial acordar la forma en que se describirán los requisitos, que a su vez, podrá generar suposiciones claras para comprender las restricciones del sistema. Las principales razones de ello son: Falta de comunicación con las partes interesadas para comprender y conocer de mejor forma los requisitos del sistema según usuarios y el cliente, y de esta forma generar alcances, suposiciones, mejoras y restricciones al sistema.
 
 # Riesgos identificados
 
