@@ -52,14 +52,14 @@ Hemos determinado que nos encontramos en el primer estado dado que se identifica
 
 # Riesgos identificados
 
-### Riesgo X
+### Flujo de trabajo con el mismo enfoque del semestre anterior
 - _Probabilidad de ocurrencia: Alto_
 - _Impacto: Alto_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Debido a los problemas y requerimientos ambiguos que se presentaron entre el cliente y el equipo de desorrlo en la fase previa del proyecto, se mantiene un cuestionamiento sobre lo que se debe lograr exactamente. No tener un objetivo claro de la problemática que se quiere abordar con el proyecto a consecuencia de los múltiples cambios en lo requerimientos o ideas por parte del cliente, hacen que pueda ser complicado avanzar de manera eficiente.
 
-### Riesgo Y
-- _Probabilidad de ocurrencia: Alto_
-- _Impacto: Alto_
+### Compatibilidad de trbajo en un nuevo equipo de desarollo
+- _Probabilidad de ocurrencia: Baja_
+- _Impacto: Medio_
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Respecto a la previa iteración del proyecto, el equipo confirmado ahora es completamente nuevo en donde solo un integrante migró directamente desde el proyecto anterior. Conforme avancemos en el proyecto habrá más conocimiento de cada una de las habilidades y sistema de trabajo del equipo, lo que puede eventualmente presentar un riesgo para el desarrollo con la incopatibilidad del equipo mismo.
