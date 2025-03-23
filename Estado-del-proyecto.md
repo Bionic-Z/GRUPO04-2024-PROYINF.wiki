@@ -3,7 +3,7 @@
 > [!IMPORTANT]  
 > **Prioritario** porque necesitamos saber los objetivos actuales del cliente
 
-- _Estado actual: Recognized
+- _Estado actual: Recognized_
 
 Para este Alpha, determinamos que nos encontramos en el estado 1, ya que estamos deficientes en la mayoría de los ítems del checklist del estado 2. La comunicación con el cliente fue muy deficiente en el proyecto en general, por ello, no se logró acordar responsabilidades con él, ni se logró un enfoque de colaboración entre las partes interesadas, y tampoco se obtuvo apoyo para la forma de trabajo del equipo. Pero creemos que el punto 2 de la checklist si se cumplió, porque el representante, en este caso el profesor, si fue autorizado a asumir responsabilidades, y a ser el intermediario entre nuestro equipo y el cliente.
 
