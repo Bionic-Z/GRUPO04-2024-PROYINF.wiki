@@ -5,7 +5,7 @@
 
 - _Estado actual: Recognized_
 
-Para este Alpha, determinamos que nos encontramos en el estado 1, ya que estamos deficientes en la mayoría de los ítems del checklist del estado 2. La comunicación con el cliente fue muy deficiente en el proyecto en general, por ello, no se logró acordar responsabilidades con él, ni se logró un enfoque de colaboración entre las partes interesadas, y tampoco se obtuvo apoyo para la forma de trabajo del equipo. Pero creemos que el punto 2 de la checklist si se cumplió, porque el representante, en este caso el profesor, si fue autorizado a asumir responsabilidades, y a ser el intermediario entre nuestro equipo y el cliente.
+Para este Alpha, determinamos que nos encontramos en el estado 1 (Recognized), ya que estamos deficientes en la mayoría de los ítems del checklist del estado 2. La comunicación con el cliente fue muy deficiente en el proyecto en general, por ello, no se logró acordar responsabilidades con él, ni se logró un enfoque de colaboración entre las partes interesadas, y tampoco se obtuvo apoyo para la forma de trabajo del equipo, pero creemos que algunos items punto 2 de la checklist si se cumplieron, porque el representante, en este caso el profesor, si fue autorizado a asumir responsabilidades, y a ser el intermediario entre nuestro equipo y el cliente.
 
 Además, establecemos que este es uno de los dos Alphas prioritarios en el proyecto, y por lo mismo, creemos que para alcanzar el siguiente estado sería fundamental poder establecer una comunicación abierta y constante con el cliente, y, de esta manera, recibir la retroalimentación que nos faltó en la etapa pasada del proyecto.
 
@@ -13,7 +13,7 @@ Además, establecemos que este es uno de los dos Alphas prioritarios en el proye
 ### Opportunity
 - _Estado actual: Value Established_
 
-Hemos determinado que nos encontramos en el estado 3 (value established), ya que comprendemos la oportunidad de la idea, conocemos a varios stakeholders, contamos con una solución propuesta, y hemos identificado problemas y sus causas fundamentales. Además, tenemos claridad sobre el valor y el impacto que nuestro software ofrecería, evaluado a través de criterios de éxito. Sin embargo, no hemos alcanzado el estado 4 (viable) a pesar de tener una solución esbozada, por las siguientes razones: el cliente podría no estar completamente satisfecho con el resultado, la solución no nos parece suficientemente rentable, y los riesgos no son del todo manejables.
+Hemos determinado que nos encontramos en el estado 3 (value established), ya que comprendemos la oportunidad de la idea, conocemos a varios stakeholders, contamos con una solución propuesta, y hemos identificado problemas y sus causas fundamentales. Además, tenemos claridad sobre el valor y el impacto que nuestro software ofrecería, evaluado a través de criterios de éxito. Sin embargo, no hemos alcanzado el estado 4 (Viable) a pesar de tener una solución esbozada, por las siguientes razones: el cliente podría no estar completamente satisfecho con el resultado, la solución no nos parece suficientemente rentable, y los riesgos no son del todo manejables.
 
 ### Software system
 > [!IMPORTANT]  
@@ -21,19 +21,19 @@ Hemos determinado que nos encontramos en el estado 3 (value established), ya que
 
 - _Estado actual: Demonstrable_
 
-Hemos determinado que nos encontramos en el estado 2 (Demonstrable), dado que actualmente el sistema de software puede ser operado (de manera limitada) por las partes interesadas, dado que la funcionalidad actual del sistema ha sido probada. Además, se conoce cuál es el contenido del sistema por medio de un video que demuestra la funcionalidad, y se tiene una documentación completa de su funcionamiento y bases. No obstante, para pasar al estado 3 (Usable), el rendimiento debe ser aceptable para el cliente y usuarios, además debe poder ser usado a nivel nacional y se debe comprender el valor añadido que el sistema de software proporciona al Ministerio de Agricultura y a sus usuarios. Las principales razones de ello son: Falta de organización y cohesión en el trabajo de equipo, falta de comunicación con clientes y usuarios para saber requerimientos, falta de conocimientos y falta de apoyo por parte del cliente.
+Hemos determinado que nos encontramos en el estado 2 (Demonstrable), ya que actualmente el sistema de software puede ser operado (de manera limitada) por las partes interesadas, dado que la funcionalidad actual del sistema ha sido probada. Además, se conoce cuál es el contenido del sistema por medio de un video que demuestra la funcionalidad, y se tiene una documentación completa de su funcionamiento y bases. No obstante, para pasar al estado 3 (Usable), el rendimiento debe ser aceptable para el cliente y usuarios, además debe poder ser usado a nivel nacional y se debe comprender el valor añadido que el sistema de software proporciona al Ministerio de Agricultura y a sus usuarios. Las principales razones de ello son: Falta de organización y cohesión en el trabajo de equipo, falta de comunicación con clientes y usuarios para saber requerimientos, falta de conocimientos y falta de apoyo por parte del cliente.
 
 Este es el segundo Alpha prioritario en el proyecto, por ello, las principales medidas que se deben tomar son una mejora en la comunicación con el cliente, para de esta forma, comprender de mejor forma los requerimientos y también generar un lazo de apoyo con él. También debe haber un cambio a nivel grupo de modo que se enfatice el apoyo mutuo y el trabajo en equipo para realizar un avance notorio en el software, pues este solo funciona para ciertos datos dados, y por lo tanto, su funcionalidad no es completa, de este modo, existiría un progreso claro que sobrepasaría el estado 2 actual.
 
 ### Work
 - _Estado actual: Menos que Initiated_
 
-En relación al trabajo, no nos encontramos ni siquiera en el estado 1 (initiated), ya que; no es claro el resultado, no son claras las restricciones, no se conoce el cómo se financiará, tampoco se tiene conocimiento de todos los stakeholders ni la prioridad del trabajo ahora mismo, esto se debe principalmente a la falta de información y feedback de parte del cliente, ya que no quedó clara la idea desde un principio.
+En relación al trabajo, no nos encontramos ni siquiera en el estado 1 (Initiated), ya que; no es claro el resultado, no son claras las restricciones, no se conoce el cómo se financiará, tampoco se tiene conocimiento de todos los stakeholders ni la prioridad del trabajo ahora mismo, esto se debe principalmente a la falta de información y feedback de parte del cliente, ya que no quedó clara la idea desde un principio.
 
 ### Way of working
 - _Estado actual: Principles Established_
 
-En cuanto a la forma de trabajo, nos encontramos en el estado 1 (principles established), ya que se tiene conocimiento de las herramientas, el contexto y los principios del equipo, pero aún no se han acordado las prácticas ni la metodología específica para trabajar. No hemos alcanzado el estado 2 (foundation established) por dos razones principales:
+En cuanto a la forma de trabajo, nos encontramos en el estado 1 (Principles established), ya que se tiene conocimiento de las herramientas, el contexto y los principios del equipo, pero aún no se han acordado las prácticas ni la metodología específica para trabajar. No hemos alcanzado el estado 2 (Foundation established) por dos razones principales:
 1. Estamos a la espera de la información actualizada por parte del cliente, ya que no se tiene certeza de si se continuará trabajando en las mismas condiciones o si habrá alguna variación que requiera definir una metodología específica.
 2. Es la primera vez que los cuatro integrantes trabajamos juntos, por lo que aún no hemos identificado nuestras fortalezas y áreas de mejora.
 
@@ -60,7 +60,7 @@ Debido a los problemas y requerimientos ambiguos que se presentaron entre el cli
 
 También se presenta la incertidumbre sobre el cliente, desconociendo si el enfoque del proyecto tendrá el mismo cliente o mismo enfoque en base a que pueda cambiar el medio de comunicación tal y como intermediarios, representantes, etc.
 
-### Compatibilidad de trbajo en un nuevo equipo de desarollo
+### Compatibilidad de trabajo en un nuevo equipo de desarollo
 - _Probabilidad de ocurrencia: Baja_
 - _Impacto: Medio_
 
@@ -70,10 +70,10 @@ Respecto a la previa iteración del proyecto, el equipo confirmado ahora es comp
 - _Probabilidad de ocurrencia: Media_
 - _Impacto: Medio_
 
-La adopción de tecnologías nuevas para este desarrollo o tecnologías ya existentes desntro del mismo pueden suponer un riesgo en cuanto a la productividad de cada miembro del equipo en función de su familiaridad con la misma.
+La adopción de tecnologías nuevas para este desarrollo o tecnologías ya existentes dentro del mismo pueden suponer un riesgo en cuanto a la productividad de cada miembro del equipo en función de su familiaridad con la misma.
 
 ### Dependencia de terceros
 - _Probabilidad de ocurrencia: Alta_
 - _Impacto: Bajo_
 
-Únicamente hay un integrante del equipo previo de desarrollo, por lo que es posible que de la totalidad del desarrollo algún porcentaje no menor haya sido desarrollo por un miembro que ya no esté presente en el equipo y en función de lo bien documentado y las buenas prácticas que hayan seguido los desarrolladores anteriores va a influir directamente en la curva de aprendizaje del equipo en el nuevo proyecto.
+Únicamente hay un integrante del equipo previo de desarrollo, por lo que es posible que de la totalidad del desarrollo algún porcentaje no menor haya sido desarrollo por un miembro que ya no esté presente en el equipo, y en función de lo bien documentado y de las buenas prácticas que hayan seguido los desarrolladores anteriores, va a influir directamente en la curva de aprendizaje del equipo en el nuevo proyecto.
