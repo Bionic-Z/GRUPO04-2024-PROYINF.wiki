@@ -62,18 +62,21 @@ También se presenta la incertidumbre sobre el cliente, desconociendo si el enfo
 
 ### Compatibilidad de trabajo en un nuevo equipo de desarollo
 - _Probabilidad de ocurrencia: Baja_
+- _Estado del riesgo: Activo y no mitigado_
 - _Impacto: Medio_
 
-Respecto a la previa iteración del proyecto, el equipo confirmado ahora es completamente nuevo en donde solo un integrante migró directamente desde el proyecto anterior. Conforme avancemos en el proyecto habrá más conocimiento de cada una de las habilidades y sistema de trabajo del equipo, lo que puede eventualmente presentar un riesgo para el desarrollo con la incompatibilidad del equipo mismo.
+Respecto a la previa iteración del proyecto, el equipo confirmado ahora es completamente nuevo en donde solo un integrante migró directamente desde el proyecto anterior. Conforme avancemos en el proyecto habrá más conocimiento de cada una de las habilidades y sistema de trabajo del equipo, lo que puede eventualmente presentar un riesgo para el desarrollo con la incompatibilidad del equipo mismo. Para mitigar esta problemática, se buscará realizar reuniones vía online, comunicación vía WhatsApp/Discord, y en caso de requirirlo, reuniones presenciales.
 
 ### Stack de tecnología utilizada
 - _Probabilidad de ocurrencia: Media_
+- _Estado del riesgo: No activo_
 - _Impacto: Medio_
 
-La adopción de tecnologías nuevas para este desarrollo o tecnologías ya existentes dentro del mismo pueden suponer un riesgo en cuanto a la productividad de cada miembro del equipo en función de su familiaridad con la misma.
+La adopción de tecnologías nuevas para este desarrollo o tecnologías ya existentes dentro del mismo pueden suponer un riesgo en cuanto a la productividad de cada miembro del equipo en función de su familiaridad con la misma. Por el momento no se tendrán medidas de mitigación hasta comprender lo que conllevará la nueva fase del proyecto.
 
 ### Dependencia de terceros
 - _Probabilidad de ocurrencia: Alta_
+- _Estado del riesgo: No activo y mitigado_
 - _Impacto: Bajo_
 
-Únicamente hay un integrante del equipo previo de desarrollo, por lo que es posible que de la totalidad del desarrollo algún porcentaje no menor haya sido desarrollo por un miembro que ya no esté presente en el equipo, y en función de lo bien documentado y de las buenas prácticas que hayan seguido los desarrolladores anteriores, va a influir directamente en la curva de aprendizaje del equipo en el nuevo proyecto.
+Únicamente hay un integrante del equipo previo de desarrollo, por lo que es posible que de la totalidad del desarrollo algún porcentaje no menor haya sido desarrollo por un miembro que ya no esté presente en el equipo, y en función de lo bien documentado y de las buenas prácticas que hayan seguido los desarrolladores anteriores, va a influir directamente en la curva de aprendizaje del equipo en el nuevo proyecto. Para mitigar esta problemática, se deberá establecer una colaboración con el equipo y el integrante del equipo previo para revisar el funcionamiento interno y externo del proyecto, adicionalmente, el integrante del equipo previo compartirá los detalles que conozca del proyecto.
