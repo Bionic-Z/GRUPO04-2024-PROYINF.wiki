@@ -1,4 +1,4 @@
-# Autoevaluación SEMAT
+# Autoevaluación SEMAT (Orden por prioridad)
 ### Stakeholders
 > [!IMPORTANT]  
 > **Prioritario** porque necesitamos saber los objetivos actuales del cliente
@@ -10,11 +10,6 @@ Para este Alpha, determinamos que nos encontramos en el estado 1 (Recognized), y
 Además, establecemos que este es uno de los dos Alphas prioritarios en el proyecto, y por lo mismo, creemos que para alcanzar el siguiente estado sería fundamental poder establecer una comunicación abierta y constante con el cliente, y, de esta manera, recibir la retroalimentación que nos faltó en la etapa pasada del proyecto.
 
 
-### Opportunity
-- _Estado actual: Value Established_
-
-Hemos determinado que nos encontramos en el estado 3 (value established), ya que comprendemos la oportunidad de la idea, conocemos a varios stakeholders, contamos con una solución propuesta, y hemos identificado problemas y sus causas fundamentales. Además, tenemos claridad sobre el valor y el impacto que nuestro software ofrecería, evaluado a través de criterios de éxito. Sin embargo, no hemos alcanzado el estado 4 (Viable) a pesar de tener una solución esbozada, por las siguientes razones: el cliente podría no estar completamente satisfecho con el resultado, la solución no nos parece suficientemente rentable, y los riesgos no son del todo manejables.
-
 ### Software system
 > [!IMPORTANT]  
 > **Prioritario** por la necesidad actual de tener la base del software
@@ -25,10 +20,16 @@ Hemos determinado que nos encontramos en el estado 2 (Demonstrable), ya que actu
 
 Este es el segundo Alpha prioritario en el proyecto, por ello, las principales medidas que se deben tomar son una mejora en la comunicación con el cliente, para de esta forma, comprender de mejor forma los requerimientos y también generar un lazo de apoyo con él. También debe haber un cambio a nivel grupo de modo que se enfatice el apoyo mutuo y el trabajo en equipo para realizar un avance notorio en el software, pues este solo funciona para ciertos datos dados, y por lo tanto, su funcionalidad no es completa, de este modo, existiría un progreso claro que sobrepasaría el estado 2 actual.
 
+
 ### Work
 - _Estado actual: Menos que Initiated_
 
 En relación al trabajo, no nos encontramos ni siquiera en el estado 1 (Initiated), ya que; no es claro el resultado, no son claras las restricciones, no se conoce el cómo se financiará, tampoco se tiene conocimiento de todos los stakeholders ni la prioridad del trabajo ahora mismo, esto se debe principalmente a la falta de información y feedback de parte del cliente, ya que no quedó clara la idea desde un principio.
+
+### Requirements
+- _Estado actual: Conceived_
+
+Hemos determinado que nos encontramos en el primer estado dado que se identifican las partes interesadas (cliente, usuarios, entre otros) que están de acuerdo con el propósito del sistema, y por ende, se tiene una comprensión compartida del alcance de este por parte de los interesados. Además, existen diversos mecanismos para gestionar los requisitos, como modelos y diagramas, donde se prioriza el uso de IA. No obstante, para alcanzar el estado 2 (Bounded) se debe tener en claro el éxito del sistema, es decir, debe ser aprobado, y para ello, es esencial acordar la forma en que se describirán los requisitos, que a su vez, podrá generar suposiciones claras para comprender las restricciones del sistema. Las principales razones de ello son: Falta de comunicación con las partes interesadas para comprender y conocer de mejor forma los requisitos del sistema según usuarios y el cliente, y de esta forma generar alcances, suposiciones, mejoras y restricciones al sistema.
 
 ### Way of working
 - _Estado actual: Principles Established_
@@ -44,11 +45,10 @@ Actualmente, el estado del equipo es 0, en base a la checklist, ya que el grupo 
 
 Igualmente, queremos mencionar que este Alpha es el tercero en la lista de prioridades, ya que dos integrantes de este equipo tuvieron problemas con sus antiguos equipos, y con esa experiencia se pudo reconocer que un equipo de trabajo deficiente puede comprometer el proyecto entero, al no haber una correcta delegación de tareas.
 
+### Opportunity
+- _Estado actual: Value Established_
 
-### Requirements
-- _Estado actual: Conceived_
-
-Hemos determinado que nos encontramos en el primer estado dado que se identifican las partes interesadas (cliente, usuarios, entre otros) que están de acuerdo con el propósito del sistema, y por ende, se tiene una comprensión compartida del alcance de este por parte de los interesados. Además, existen diversos mecanismos para gestionar los requisitos, como modelos y diagramas, donde se prioriza el uso de IA. No obstante, para alcanzar el estado 2 (Bounded) se debe tener en claro el éxito del sistema, es decir, debe ser aprobado, y para ello, es esencial acordar la forma en que se describirán los requisitos, que a su vez, podrá generar suposiciones claras para comprender las restricciones del sistema. Las principales razones de ello son: Falta de comunicación con las partes interesadas para comprender y conocer de mejor forma los requisitos del sistema según usuarios y el cliente, y de esta forma generar alcances, suposiciones, mejoras y restricciones al sistema.
+Hemos determinado que nos encontramos en el estado 3 (value established), ya que comprendemos la oportunidad de la idea, conocemos a varios stakeholders, contamos con una solución propuesta, y hemos identificado problemas y sus causas fundamentales. Además, tenemos claridad sobre el valor y el impacto que nuestro software ofrecería, evaluado a través de criterios de éxito. Sin embargo, no hemos alcanzado el estado 4 (Viable) a pesar de tener una solución esbozada, por las siguientes razones: el cliente podría no estar completamente satisfecho con el resultado, la solución no nos parece suficientemente rentable, y los riesgos no son del todo manejables.# 
 
 # Riesgos identificados
 
