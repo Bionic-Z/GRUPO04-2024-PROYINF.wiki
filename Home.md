@@ -14,4 +14,8 @@
 
 ## Ingeniería de software
 - [Estado del proyecto](estado-del-proyecto)
+- [Actualización de objetivos y criterios de éxito](actualizacion-de-objetivos-y-criterios-de-éxito)
+- [Actualización de actores relevantes y diagrama de contexto](nuevos-actores-relevantes-y-diagrama-de-contexto)
+- [Actualización de modelo de dominio](actualizacion-de-modelo-de-dominio)
+- [Actualización de diagramas de secuencia](actualizacion-de-diagramas-de-secuencia)
 
