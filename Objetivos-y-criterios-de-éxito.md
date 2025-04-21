@@ -10,8 +10,8 @@ El proyecto es considerado exitoso si:
 1. Recopilar información, usando para ello fuentes de datos científicas, monitoreo de tendencias agrícolas, e importación de datos externos.
 2. Procesar la información, clasificándola por tema, con filtros que seleccionen lo más importante, y herramientas que analicen los datos y generen un resumen.
 3. Generar boletines de forma rápida y eficaz, considerando las plantillas establecidas, incorporación de gráficos, y una vista previa del boletín.
--Publicar el boletín en la web, y distribuirlo en redes sociales y por correo electrónico. Además de mantener un historial de versiones anteriores de los boletines.
--Permitir el trabajo colaborativo en la creación de boletines, estableciendo roles de usuario con diferentes niveles de acceso.
+4. Publicar el boletín en la web, y distribuirlo en redes sociales y por correo electrónico. Además de mantener un historial de versiones anteriores de los boletines.
+5. Permitir el trabajo colaborativo en la creación de boletines, estableciendo roles de usuario con diferentes niveles de acceso.
 
 
 ## **Previo:**
