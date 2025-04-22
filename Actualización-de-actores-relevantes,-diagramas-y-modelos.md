@@ -1,5 +1,3 @@
-* # **Actualización de actores relevantes, diagramas y modelos:**
-
 ## **Actores relevantes:**
 
 * **Editor:** Es el responsable del proceso de creación de boletines, los cuales, son generados de forma colaborativa.
