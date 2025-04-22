@@ -1,5 +1,3 @@
-# **Actualización de objetivo y criterios de éxito:**
-
 ### Objetivo: 
 Creación de boletines (con diversos formatos) con una estructura establecida. Para ello, se considera la recopilación y procesamiento de datos, gestión de usuarios en la página, además de su posterior publicación y distribución.
 
