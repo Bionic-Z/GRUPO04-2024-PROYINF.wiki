@@ -14,7 +14,8 @@
 
 ## Ingeniería de software
 - [Estado del proyecto](estado-del-proyecto)
+- [Proceso descrito por el cliente y requerimientos escogidos](proceso-descrito-por-el-cliente-y-requerimientos-escogidos) 
 - [Actualización de objetivo y criterios de éxito](actualizacion-de-objetivo-y-criterios-de-éxito)
-- [Análisis de impacto y actualización de artefactos](analisis-de-impacto-y-actualizacion-de-artefactos)
-- [Requerimientos escogidos y estimación de HU's](estimacion-de-hu's)
+- [Actualización de actores relevantes, diagramas y modelos)[actualizacion-de-actores-relevantes-,-diagramas-y-modelos]
+- [Estimación de HU's](estimacion-de-hu's)
 - [Proceso descrito por el cliente](proceso-descrito-por-el-cliente)
