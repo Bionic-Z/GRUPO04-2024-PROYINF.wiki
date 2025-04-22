@@ -14,7 +14,7 @@
 
 ## Ingeniería de software
 - [Estado del proyecto](estado-del-proyecto)
-- [Actualización de objetivos y criterios de éxito](actualizacion-de-objetivos-y-criterios-de-éxito)
+- [Actualización de objetivo y criterios de éxito](actualizacion-de-objetivo-y-criterios-de-éxito)
 - [Análisis de impacto y actualización de artefactos](analisis-de-impacto-y-actualizacion-de-artefactos)
-- [Estimación de HU's](estimacion-de-hu's)
+- [Requerimientos escogidos y estimación de HU's](estimacion-de-hu's)
 - [Proceso descrito por el cliente](proceso-descrito-por-el-cliente)
