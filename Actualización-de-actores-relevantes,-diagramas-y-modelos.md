@@ -26,7 +26,7 @@ Principalmente, para las modificaciones existentes se tomó en consideración lo
 
 * # **Análisis de impacto:**
 
-Los nuevos requerimientos traen consigo un gran impacto para el proyecto base, por ello, comprendemos que lo que únicamente se mantiene es la página principal (aunque podría sufrir pequeñas modificaciones) y algunas características del especialista, como retroalimentar, aceptar y subir un boletín a la página principal. Analizamos que el resto de funcionalidades podrían desecharse o algunas de ellas podrían utilizarse para añadir un valor agregado al "nuevo proyecto". 
+Los nuevos requerimientos traen consigo un gran impacto para el proyecto base, por ello, comprendemos que lo que podría mantenerse del antiguo código (según la decisión del equipo) es la página principal (aunque podría sufrir pequeñas modificaciones) y algunas características del especialista, como retroalimentar, aceptar y subir un boletín a la página principal. Analizamos que el resto de funcionalidades podrían desecharse o algunas de ellas podrían utilizarse para añadir un valor agregado al "nuevo proyecto". 
 
 
 **Las principales razones:** Cambios de actores y en sus atribuciones, cambios en la forma de crear un boletín (forma manual en vez de IA), y el importante cambio del uso de datos (uso, análisis y recopilación de datos) junto a añadir accesibilidad para el lector.
