@@ -15,7 +15,7 @@
 | Salida esperada  | Página de login se recarga con mensaje de error<br>Código HTTP: `200` |
 | Contexto         | El usuario existe, pero la contraseña no coincide            |
 
-## Pruebas `/login/`
+## Pruebas `/login/usuarios`
 **Caso 1: Acceso permitido a /usuarios/ como admin**
 
 | Elemento         | Valor                                                        |
