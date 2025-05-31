@@ -32,3 +32,7 @@
 | Salida esperada  | Redirección a `/dashboard/`<br>Código HTTP: `302`           |
 | Contexto         | Usuario autenticado pero sin permisos suficientes            |
 
+
+## Ejecución
+![image](https://github.com/user-attachments/assets/3bae1dc7-a8e3-47b6-9070-7d1973e03ddf)
+
