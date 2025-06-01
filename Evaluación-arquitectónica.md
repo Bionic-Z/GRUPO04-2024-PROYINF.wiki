@@ -5,7 +5,7 @@
 | Análisis y procesamiento de información | Interoperabilidad, rendimiento y usabilidad | 
 | Generación y publicación de boletines | Modificabilidad, deployabilidad y disponibilidad|
 
-_**Arquitectura utilizada:** Microservicios (contenedores-Docker) y MVT (Modelo-Vista-Plantilla) para facilidad de modificación y una mejor gestión de datos y despliegue de vistas_
+_**Arquitectura utilizada:** Microservicios (contenedores-Docker) y MVT (Modelo-Vista-Plantilla) para facilidad de modificación y una mejor gestión de datos, vistas y plantillas_
 
 # Impacto en las decisiones arquitectónicas
 
