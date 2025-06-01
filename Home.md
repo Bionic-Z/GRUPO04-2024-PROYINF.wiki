@@ -20,3 +20,4 @@
 - [Estimación de HU's](Estimacion-de-hu's)
 - [Registro de trabajo](https://docs.google.com/spreadsheets/d/1y9sYyUCD42wDYtVBpSJpuGwCGxvgGgcQPoWfvraKiUw/edit?usp=sharing)
 - [Casos de pruebas](Casos-de-pruebas)
+- [Evaluación arquitectónica](Evaluación-arquitectónica)
