@@ -82,11 +82,11 @@ Se ha elegido la historia de usuario número 1 como prioritaria, ya que por orde
 **Tareas:** Las tareas que conllevan a la implementación de esta HU son:
 
 1. Elegir un editor visual según requisitos (permite edición de plantillas, inserción de imágenes, entre otras funcionalidades)
-2. Integrar a frontend
+2. Integrar a backend
 > * Crear endpoint en el archivo view
 > * Crear archivo urls para agregar URL
 > * Crear models.py para guardar contenido
 > * Añadir cambios a settings
 
-3. Integrar a backend
+3. Integrar a frontend
 > * Crear plantilla html para crear contenido y otro para listar contenido creado
