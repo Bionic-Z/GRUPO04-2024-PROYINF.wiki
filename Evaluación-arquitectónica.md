@@ -5,7 +5,7 @@
 | Análisis y procesamiento de información | Interoperabilidad, rendimiento y usabilidad | 
 | Generación y publicación de boletines | Modificabilidad, deployabilidad y disponibilidad|
 
-_**Arquitectura utilizada:** Microservicios (contenedores-Docker) y MVT (Modelo-Vista-Plantilla) para facilidad de modificación y una mejor gestión de datos, vistas y plantillas_
+_**Arquitectura utilizada:** Microservicios (contenedores-Docker) y MVT (Modelo-Vista-Template) para facilidad de modificación y una mejor gestión de datos, vistas y plantillas_
 
 # Impacto en las decisiones arquitectónicas
 
@@ -21,7 +21,7 @@ Hasta ahora, la solución actual de arquitectura no sufre consecuencia alguna.
 
 # Análisis diseño actual
 
-El diseño actual considera como puntos importantes la escalabilidad y la mantenibilidad del sistema, principalmente por los cambios generados por el cliente en los requisitos, y por los requerimientos elegidos a inicios de semestre, que sí o sí deben implementarse a lo largo del semestre. Es por ello que, actualmente, se cuenta con una Arquitectura MVT en Docker, ya que de este modo permite la separación de responsabilidades de mejor forma, facilita el desarrollo, el mantenimiento y la escalabilidad del sistema.
+El diseño actual considera como puntos importantes la escalabilidad y la mantenibilidad del sistema, principalmente por los cambios generados por el cliente en los requisitos, y por los requerimientos elegidos a inicios de semestre, que sí o sí deben implementarse a lo largo del semestre. Es por ello que, actualmente, se cuenta con una Arquitectura MVT con Django y Docker, ya que de este modo permite la separación de responsabilidades de mejor forma, facilita el desarrollo, el mantenimiento y la escalabilidad del sistema.
 
 # Trade-offs
 
@@ -31,7 +31,7 @@ Implementar el patrón MVT junto con la arquitectura basada en microservicios es
 
 * **Trade-off: Entorno de desarrollo sencillo / Acceso remoto**
 
-Elegir el framework Django para el desarrollo de una aplicación web es una decisión de arquitectura que simplifica su utilización en la etapa de desarrollo, ya que es sencillo de instalar, ejecutar, y estructurar gracias al patrón MVT. También, su organización junto con sus herramientas incorporadas, ayudan a la mantenibilidad del proyecto. Pero, a su vez, Django se especializa en el desarrollo para el entorno local, por lo que, para poder acceder a un proyecto de forma remota, es decir, desplegar el proyecto públicamente, es necesario implementar configuraciones adicionales, como integración de servidores web, lo que podría ser un riesgo al complejizar el sistema más de lo previsto inicialmente.
+Elegir el framework Django para el desarrollo de una aplicación web es una decisión de arquitectura que simplifica su utilización en la etapa de desarrollo, ya que es sencillo de instalar, ejecutar, y estructurar gracias al patrón MVT y Docker. También, su organización junto con sus herramientas incorporadas, ayudan a la mantenibilidad del proyecto. Pero, a su vez, Django se especializa en el desarrollo para el entorno local, por lo que, para poder acceder a un proyecto de forma remota, es decir, desplegar el proyecto públicamente, es necesario implementar configuraciones adicionales, como integración de servidores web y mejoras en la seguridad, lo que podría ser un riesgo al complejizar el sistema más de lo previsto inicialmente.
 
 * **Trade-off: Modularidad / Rendimiento**
 
