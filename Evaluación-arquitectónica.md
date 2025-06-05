@@ -25,7 +25,7 @@ El diseño actual considera como puntos importantes la escalabilidad y la manten
 
 # Trade-offs
 
-* **Trade-off: Adaptabilidad / Complejidad **
+* **Trade-off: Adaptabilidad / Complejidad**
 
 Implementar el patrón MVT junto con la arquitectura basada en microservicios es muy útil en este tipo de proyectos, ya que se puede modificar componentes de forma individual, es decir, sin comprometer a los demás. Sin embargo, esto genera mayor complicación a la hora de desarrollar el proyecto, ya que, se requiere de conocimientos y herramientas adicionales, como Docker. Además, la falla de un microservicio puede afectar todo el funcionamiento, lo cual puede representar un riesgo significativo si no hay una correcta gestión, o no se remedia a tiempo.
 
