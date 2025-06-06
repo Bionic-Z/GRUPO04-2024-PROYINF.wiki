@@ -43,12 +43,3 @@ El mensaje original estaba en español, pero Django lo renderizaba en inglés en
 La nueva condición hace la prueba más robusta al validar un fragmento común del mensaje, sin depender del idioma completo.
 
 Evita falsos negativos en CI/CD o entornos con configuración LANGUAGE_CODE='en'.
-
-3. Nuevas versiones incorporadas a la plataforma
-Como resultado de estas mejoras, se actualizaron las historias de usuario con nuevas versiones más robustas:
-
-Login_v2: incorpora una prueba más flexible y tolerante al entorno respecto al manejo de errores por credenciales incorrectas.
-
-Permisos_v2: evita errores estructurales en el entorno de pruebas gracias al uso de get_or_create en grupos.
-
-Estas versiones han sido validadas exitosamente con python manage.py test en entorno Docker, integrándose así a la plataforma del grupo como parte del proceso de iteración.
