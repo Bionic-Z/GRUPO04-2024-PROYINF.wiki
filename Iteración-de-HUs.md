@@ -14,7 +14,7 @@ Las pruebas fueron funcionales, pero presentaron fallos o limitaciones al ejecut
 `cls.admin_group, _ = Group.objects.get_or_create(name="admin")`
 
 
-## Rationale:
+#### Rationale:
 
 Evita el error de clave duplicada al intentar crear un grupo "admin" que ya existe.
 
