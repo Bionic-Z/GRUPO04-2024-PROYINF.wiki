@@ -1,4 +1,4 @@
-#  1. Evaluación basada en pruebas (Hito 3)
+# 1. Evaluación basada en pruebas (Hito 3)
 Durante el Hito 3 se diseñaron pruebas unitarias para validar el comportamiento esperado de dos funcionalidades clave:
 
 **Login**: validación del inicio de sesión.
@@ -45,3 +45,4 @@ La nueva condición hace la prueba más robusta al validar un fragmento común d
 Evita falsos negativos en CI/CD o entornos con configuración LANGUAGE_CODE='en'.
 
 ## Nuevo Test:
+![image](https://github.com/user-attachments/assets/e2d9c868-0b26-4f06-b838-fa1651d1ade2)
