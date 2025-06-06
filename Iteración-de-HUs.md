@@ -8,7 +8,7 @@ Durante el Hito 3 se diseñaron pruebas unitarias para validar el comportamiento
 Las pruebas fueron funcionales, pero presentaron fallos o limitaciones al ejecutarse en entornos con datos persistentes o con mensajes de error localizados, lo que motivó ajustes para asegurar su estabilidad.
 
 # 2. Modificaciones de artefactos y código
- a) **test_manage_users.py**
+ ### a) **test_manage_users.py**
 ## Cambio realizado:
 
 `cls.admin_group, _ = Group.objects.get_or_create(name="admin")`
