@@ -36,7 +36,7 @@ en lugar de:
 
 `self.assertIn("Por favor introduzca un nombre de usuario y una contraseña correctos", response.content.decode())`
 
-Rationale:
+**Rationale:**
 
 El mensaje original estaba en español, pero Django lo renderizaba en inglés en entornos sin localización activa.
 
