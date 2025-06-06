@@ -1,9 +1,9 @@
 ##  1. Evaluación basada en pruebas (Hito 3)
 Durante el Hito 3 se diseñaron pruebas unitarias para validar el comportamiento esperado de dos funcionalidades clave:
 
-Login_v1: validación del inicio de sesión.
+**Login_v1**: validación del inicio de sesión.
 
-Permisos_v2: control de acceso a la vista de administración de usuarios (_/usuarios/_).
+**Permisos_v2**: control de acceso a la vista de administración de usuarios (_/usuarios/_).
 
 Las pruebas fueron funcionales, pero presentaron fallos o limitaciones al ejecutarse en entornos con datos persistentes o con mensajes de error localizados, lo que motivó ajustes para asegurar su estabilidad.
 2. Modificaciones de artefactos y código
