@@ -43,3 +43,5 @@ El mensaje original estaba en español, pero Django lo renderizaba en inglés en
 La nueva condición hace la prueba más robusta al validar un fragmento común del mensaje, sin depender del idioma completo.
 
 Evita falsos negativos en CI/CD o entornos con configuración LANGUAGE_CODE='en'.
+
+## Nuevo Test:
