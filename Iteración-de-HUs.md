@@ -6,7 +6,8 @@ Durante el Hito 3 se diseñaron pruebas unitarias para validar el comportamiento
 **Permisos_v2**: control de acceso a la vista de administración de usuarios (_/usuarios/_).
 
 Las pruebas fueron funcionales, pero presentaron fallos o limitaciones al ejecutarse en entornos con datos persistentes o con mensajes de error localizados, lo que motivó ajustes para asegurar su estabilidad.
-2. Modificaciones de artefactos y código
+
+# 2. Modificaciones de artefactos y código
  a) **test_manage_users.py**
 ## Cambio realizado:
 
