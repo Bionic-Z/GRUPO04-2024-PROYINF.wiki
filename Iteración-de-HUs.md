@@ -24,7 +24,7 @@ Mejora la estabilidad del entorno de testing.
 
  b) **test_login.py** → **test_login_invalid_password**
 
-Cambio realizado:
+## Cambio realizado:
 
 `self.assertIn("username and password", response.content.decode())`
 
