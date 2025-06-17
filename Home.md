@@ -22,3 +22,4 @@
 - [Casos de pruebas](Casos-de-pruebas)
 - [Evaluación arquitectónica](Evaluación-arquitectónica)
 - [Iteración de HUs](Iteración-de-HUs)
+- [Re-estimación de HUs](Re-estimación-de-HUs)
