@@ -13,14 +13,20 @@
 
 
 ## Ingeniería de software
-- [Estado del proyecto](estado-del-proyecto)
-- [Proceso descrito por el cliente y requerimientos escogidos](Proceso-descrito-por-el-cliente-y-requerimientos-escogidos) 
-- [Actualización de objetivo y criterios de éxito](Actualización-de-objetivo-y-criterios-de-éxito)
-- [Actualización de actores relevantes, diagramas y modelos](Actualización-de-actores-relevantes,-diagramas-y-modelos)
-- [Estimación de HU's](Estimacion-de-hu's)
+- ### Hito 1:
+  - [Estado del proyecto](estado-del-proyecto)
+  - [Proceso descrito por el cliente y requerimientos escogidos](Proceso-descrito-por-el-cliente-y-requerimientos-escogidos) 
+- ### Hito 2:
+  - [Actualización de objetivo y criterios de éxito](Actualización-de-objetivo-y-criterios-de-éxito)
+  - [Actualización de actores relevantes, diagramas y modelos](Actualización-de-actores-relevantes,-diagramas-y-modelos)
+- ### Hito 3:
+  - [Estimación de HU's](Estimacion-de-hu's)
+  - [Casos de pruebas](Casos-de-pruebas)
+- ### Hito 4:
+  - [Evaluación arquitectónica](Evaluación-arquitectónica)
+  - [Iteración de HUs](Iteración-de-HUs)
+- ### Hito 5:
+  - [Re-estimación de HUs](Re-estimación-de-HUs)
+  - [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
+
 - [Registro de trabajo](https://docs.google.com/spreadsheets/d/1y9sYyUCD42wDYtVBpSJpuGwCGxvgGgcQPoWfvraKiUw/edit?usp=sharing)
-- [Casos de pruebas](Casos-de-pruebas)
-- [Evaluación arquitectónica](Evaluación-arquitectónica)
-- [Iteración de HUs](Iteración-de-HUs)
-- [Re-estimación de HUs](Re-estimación-de-HUs)
-- [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
