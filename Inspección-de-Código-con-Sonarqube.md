@@ -36,3 +36,6 @@ El atributo lang="es" fue agregado en el <html> y la lógica del bucle fue refac
 
 > [!NOTE]
 > Documentación disponible en `"inspections/"`
+
+# Comentarios finales: <br/>
+En ambos casos los issues detectados por SonarCloud son relevantes para generar mejoras en el sistema, aún si estos problemas pueden no parecer relevantes, sin embargo, nuestro equipo busca generar la mejor versión del programa para tratar satisfacer de completamente las expectativas del cliente.
