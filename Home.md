@@ -23,3 +23,4 @@
 - [Evaluación arquitectónica](Evaluación-arquitectónica)
 - [Iteración de HUs](Iteración-de-HUs)
 - [Re-estimación de HUs](Re-estimación-de-HUs)
+- [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
