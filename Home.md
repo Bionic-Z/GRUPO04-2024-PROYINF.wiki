@@ -26,7 +26,9 @@
   - [Evaluación arquitectónica](Evaluación-arquitectónica)
   - [Iteración de HUs](Iteración-de-HUs)
 - ### Hito 5:
-  - [Re-estimación de HUs](Re-estimación-de-HUs)
   - [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
+  - [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga-con-Apache-JMeter)
+  - [Mejoramiento de HU](Mejoramiento-de-HU)
+  - [Re-estimación de HUs](Re-estimación-de-HUs)
 
 - [Registro de trabajo](https://docs.google.com/spreadsheets/d/1y9sYyUCD42wDYtVBpSJpuGwCGxvgGgcQPoWfvraKiUw/edit?usp=sharing)
