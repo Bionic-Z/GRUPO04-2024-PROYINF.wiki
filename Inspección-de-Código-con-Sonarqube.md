@@ -29,10 +29,10 @@ Se corrigió utilizando uuid.uuid4() para generar nombres seguros, manteniendo l
 No se identifica el idioma predeterminado de un documento (línea 3). Comportamientos inesperados y errores por bucle con asignación dentro de sí (línea 15)
 
 :cloud: **Recomendación de SonarCloud** <br/>
-Uso de lang xml:lang para indicar idioma para una correcta interpretación del contenido en navegadores, y actualizar el contador del bucle solo en la declaración de actualización del bucle para evitar posibles errores
+Uso de `lang xml:lang` para indicar idioma para una correcta interpretación del contenido en navegadores, y actualizar el contador del bucle solo en la declaración de actualización del bucle para evitar posibles errores
 
 :muscle: **Acción tomada**
-El atributo lang="es" fue agregado en el <html> y la lógica del bucle fue refactorizada
+El atributo `lang="es"` fue agregado en el `<html>` y la lógica del bucle fue refactorizada
 
 > [!NOTE]
 > Documentación disponible en `"inspections/"`
