@@ -35,4 +35,4 @@ Uso de lang xml:lang para indicar idioma y actualizar el contador del bucle solo
 El atributo lang="es" fue agregado en el <html> y la lógica del bucle fue refactorizada
 
 > [!NOTE]
-> Documentación disponible en "inspections/"
+> Documentación disponible en `"inspections/"`
