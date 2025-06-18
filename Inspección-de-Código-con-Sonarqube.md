@@ -1,4 +1,4 @@
-# Quality Issues
+# Quality Issues (_asociados a HU 1: Edición_)
 
 ## Issue 1 – Security [E - Blocker]
 
