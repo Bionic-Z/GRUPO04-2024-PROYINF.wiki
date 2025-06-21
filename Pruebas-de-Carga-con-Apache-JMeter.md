@@ -7,7 +7,7 @@
 
 **Análisis del resultado esperado:**
 
-A pesar de que en general los resultados indican valores aceptables (menores a 1 segundo), no es posible decir que el sistema cumple con la condición esperada, ya que existen respuestas que superan el valor aceptado. Esto nos ayuda a concluir que logramos una prueba válida, que nos muestra una amplia gama de resultados, como en un sistema real. 
+A pesar de que en general los resultados indican valores aceptables (menores a 1 segundo), no es posible decir que el sistema cumple con la condición esperada, ya que existen respuestas que superan el valor aceptado. Esto nos ayuda a concluir que logramos una prueba válida, con un amplio rango de resultados, es decir, hay que prestar atención a este endpoint, porque nos indica que hay pequeños defectos. 
 
 Algunas razones por las que no se cumple siempre la condición esperada podrían relacionarse con una sobrecarga del servidor, o desincronización del endpoint.
 > [!NOTE]
@@ -28,7 +28,7 @@ Además, es posible confirmar que esta prueba es fallida, lo que significa que e
 > [!NOTE]
 > Análisis más detallado y presentación de resultados de Prueba 2 en: `" loadtests/"`
 
-## Prueba 3: Prueba de carga y funcionalidad sobre /signup/ con registro incorrecto
+## Prueba 3: Prueba de carga y funcionalidad sobre el endpoint /signup/ con registro incorrecto
 * Petición HTTP: POST
 * Cantidad de usuarios simulados: 1000
 * Condición esperada: El sistema responde en menos de 1 segundo (1000 ms) para cada usuario.
