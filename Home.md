@@ -27,8 +27,8 @@
   - [Iteración de HUs](Iteración-de-HUs)
 - ### Hito 5
   - [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
-  - [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga-con-Apache-JMeter)
   - [Mejoramiento de HU](Mejoramiento-de-HU)
+  - [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga-con-Apache-JMeter)
   - [Re-estimación de HUs](Re-estimación-de-HUs)
 
 - ### [Registro de trabajo](https://docs.google.com/spreadsheets/d/1y9sYyUCD42wDYtVBpSJpuGwCGxvgGgcQPoWfvraKiUw/edit?usp=sharing)
