@@ -10,6 +10,13 @@
 A pesar de que en general los resultados indican valores aceptables (menores a 1 segundo), no es posible decir que el sistema cumple con la condición esperada, ya que existen respuestas que superan el valor aceptado. Esto nos ayuda a concluir que logramos una prueba válida, con un amplio rango de resultados, es decir, hay que prestar atención a este endpoint, porque nos indica que hay pequeños defectos. 
 
 Algunas razones por las que no se cumple siempre la condición esperada podrían relacionarse con una sobrecarga del servidor, o desincronización del endpoint.
+
+### Ejecución:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a4c3d172-eb82-4499-9427-ce0b2e7ab7b4" width="800" height="350"> <br>
+  <img src="https://github.com/user-attachments/assets/1198e51c-6e8d-4dc3-8660-0083795df276" width="300" height="300">
+</p>
+
 > [!NOTE]
 > Análisis más detallado y presentación de resultados de Prueba 1 en: `" loadtests/"`
 
