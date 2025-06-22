@@ -15,12 +15,12 @@ Uso de ruta construida con datos controlados por el usuario (image.name) para gu
 Validar las rutas creadas a partir de datos no confiables
 
 :muscle: **Acción tomada** <br/> 
-Se corrigió utilizando uuid.uuid4() para generar nombres seguros, manteniendo la extensión original
+Hacer uso de uuid.uuid4() para generar nombres seguros, manteniendo la extensión original
 
 ## Issue 2 - Reliability [C - Important]
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f2e0718f-643f-45c0-b16b-5c9de4333b3c" width="800" height="250">
+  <img src="https://github.com/user-attachments/assets/f2e0718f-643f-45c0-b16b-5c9de4333b3c" width="800" height="250">
 </p>
 
 :paperclip: **Archivo:** `crear_contenido.html`_, línea 3 y 15 afectadas por problemas independientes_
@@ -32,7 +32,7 @@ No se identifica el idioma predeterminado de un documento (línea 3). Comportami
 Uso de `lang xml:lang` para indicar idioma para una correcta interpretación del contenido en navegadores, y actualizar el contador del bucle solo en la declaración de actualización del bucle para evitar posibles errores
 
 :muscle: **Acción tomada**
-El atributo `lang="es"` fue agregado en el `<html>` y la lógica del bucle fue refactorizada
+Agregar atributo `lang="es"` en el `<html>` y refactorizar lógica del bucle
 
 > [!NOTE]
 > Documentación disponible en `"inspections/"`
