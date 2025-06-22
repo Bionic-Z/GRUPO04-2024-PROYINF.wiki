@@ -7,6 +7,17 @@ Esta información se encuentra en la carpeta `inspections/` del repositorio base
 - Se refactorizó la lógica de carga de imágenes para generar nombres de archivo únicos en cada imagen subida, evitando colisiones y sobrescrituras.
 - Se limpiaron las declaraciones de importación para mejorar la organización y mantenibilidad del código.
 
+### Resultados de re-inspección con SonarQube
+
+![image](https://github.com/user-attachments/assets/19ed7b3c-9451-401d-a10f-72ebf4bc8a0f)
+
+El nuevo análisis no muestra problemas de ningún nivel en el nuevo código añadido
+<p>
+  <img src="https://github.com/user-attachments/assets/a66295e0-ab8f-4626-8900-92ad7b2d5f10" weight="250" height="250">
+</p>
+
+Sin embargo, en forma general, presenta problemas de seguridad dentro de `contenido_view` a pesar de los cambios
+
 ### Commits asociados
 
 - [`0a8958421a816852c41484bece9d264db66b56cc`](https://github.com/Bionic-Z/GRUPO04-2024-PROYINF/commit/0a8958421a816852c41484bece9d264db66b56cc): Add language attribute to HTML tag and adjust heading size for improved accessibility
