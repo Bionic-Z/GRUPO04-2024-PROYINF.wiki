@@ -16,7 +16,7 @@ El nuevo análisis no muestra problemas de ningún nivel en el nuevo código añ
   <img src="https://github.com/user-attachments/assets/a66295e0-ab8f-4626-8900-92ad7b2d5f10" weight="250" height="250">
 </p>
 
-Sin embargo, en forma general, presenta problemas de seguridad dentro de `contenido_view` a pesar de los cambios
+El resultado se debe a que se concatena el nombre de la imagen con el uuid4, pero a pesar de que uuid4() hace que el nombre parezca único, el path sigue siendo vulnerable si se concatena directamente, algo que en el momento no consideramos.
 
 ### Commits asociados
 
